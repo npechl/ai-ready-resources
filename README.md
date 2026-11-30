@@ -23,3 +23,7 @@ zensical build
 
 The JSON-LD identifiers use a placeholder namespace (`https://example.org/embl-ebi/ai-readiness/`);
 change `BASE` in `src/build_jsonld.py` once a persistent one exists.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
