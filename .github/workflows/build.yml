@@ -1,0 +1,38 @@
+name: build
+
+# Checks that the committed JSON-LD matches data/*.txt and that the website still builds.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate JSON-LD from data/
+        run: python3 src/build_jsonld.py
+
+      - name: Check generated JSON-LD is up to date
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::Generated JSON-LD is out of date. Run 'python3 src/build_jsonld.py' and commit the result."
+            git status --short
+            git diff --stat
+            exit 1
+          fi
+
+      - name: Install Zensical
+        run: pip install zensical
+
+      - name: Generate website pages
+        run: python3 src/build_site.py
+
+      - name: Build website
+        run: zensical build
