@@ -3,7 +3,7 @@
   "FAIR implementation": "https://www.go-fair.org/how-to-go-fair/fair-implementation-profile/",
   "Identifiers.org": "https://identifiers.org/",
   "MLCommons Croissant": "https://github.com/mlcommons/croissant",
-  "OpenAPI Specification": "https://github.com/openai/openai-openapi",
+  "OpenAPI Specification": "https://spec.openapis.org/oas/latest.html",
   "RDA FAIR indicators": "https://www.rd-alliance.org/groups/fair-data-maturity-model-wg/outputs/fair-data-maturity-model-specification-and-guidelines/",
   "RO-Crate": "https://www.researchobject.org/ro-crate/",
   "W3C Data": "https://www.w3.org/TR/dwbp/",
