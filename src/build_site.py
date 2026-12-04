@@ -3,7 +3,7 @@
 
 Reads:  criteria/, principles/, assessment-objects/, schemas/index.jsonld
 Writes: website/criteria/, website/principles/, website/objects/
-        (all generated and git-ignored; website/index.md is hand-written)
+        (all generated, but committed so CI can build the site; website/index.md is hand-written)
 
 Usage: python3 src/build_site.py && zensical serve
 """
