@@ -1,4 +1,4 @@
-# ai-ready-resources
+# AI-ready-resources
 
 The EMBL-EBI AI-readiness assessment criteria as machine-readable JSON-LD, plus a static
 website for browsing them.
